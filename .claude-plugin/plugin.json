@@ -1,0 +1,8 @@
+{
+  "name": "codebase-omniscient",
+  "description": "Deep-dive codebase analysis skill for exhaustive mapping, dependency tracing, and architectural comprehension.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name"
+  }
+}
